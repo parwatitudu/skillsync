@@ -1,0 +1,136 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f4f6f9;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #1e293b;
+  color: #fff;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+header h1 { margin: 0; }
+header p { margin: 0.3rem 0 0; color: #94a3b8; }
+
+.container {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.hidden { display: none !important; }
+
+.card {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  margin-bottom: 1.5rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .grid { grid-template-columns: 1fr; }
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+input, select, button {
+  padding: 0.7rem;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  font-size: 0.95rem;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover { background: #1d4ed8; }
+.secondary-btn { background: #475569; }
+.accept-btn { background: #16a34a; padding: 0.4rem 0.8rem; }
+.reject-btn { background: #dc2626; padding: 0.4rem 0.8rem; }
+
+.user-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #e2e8f0;
+  padding: 0.8rem 1.2rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.tag-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tag-list li {
+  padding: 0.3rem 0.7rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.offer li { background: #dcfce7; color: #166534; }
+.want li { background: #dbeafe; color: #1e40af; }
+
+.match-item, .req-item {
+  border: 1px solid #e2e8f0;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 0.8rem;
+}
+
+.score-badge {
+  background: #fef08a;
+  color: #854d0e;
+  padding: 0.2rem 0.6rem;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 0.85rem;
+  float: right;
+}
+
+#chat-box {
+  margin-top: 1rem;
+  border-top: 2px solid #e2e8f0;
+  padding-top: 1rem;
+}
+
+#messages-container {
+  height: 180px;
+  overflow-y: auto;
+  border: 1px solid #cbd5e1;
+  padding: 0.7rem;
+  border-radius: 6px;
+  margin-bottom: 0.7rem;
+  background: #f8fafc;
+}
+
+.msg { margin-bottom: 0.5rem; font-size: 0.9rem; }

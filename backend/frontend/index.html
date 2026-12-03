@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkillSync | Real-Time Skill Exchange</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>SkillSync</h1>
+    <p>Trade what you know. Learn what you don't.</p>
+  </header>
+
+  <main class="container">
+    <!-- Section 1: Profile Login/Creation -->
+    <section id="auth-section" class="card">
+      <h2>1. Create / Access Skill Profile</h2>
+      <form id="profile-form">
+        <input type="text" id="user-name" placeholder="Full Name (e.g., Student A)" required />
+        <input type="email" id="user-email" placeholder="Email Address" required />
+        <input type="text" id="user-bio" placeholder="Short Bio (e.g., CS Junior)" />
+        <button type="submit">Enter Platform</button>
+      </form>
+    </section>
+
+    <!-- Dashboard (Hidden until logged in) -->
+    <div id="dashboard" class="hidden">
+      <div class="user-banner">
+        <h3 id="welcome-msg">Welcome!</h3>
+        <button onclick="refreshAll()" class="secondary-btn">Sync Data</button>
+      </div>
+
+      <div class="grid">
+        <!-- Section 2: Manage Skills -->
+        <section class="card">
+          <h2>2. My Skills</h2>
+          <form id="skill-form">
+            <input type="text" id="skill-name" placeholder="Skill (e.g., React, Python)" required />
+            <select id="skill-type">
+              <option value="OFFER">I Can Teach (Offer)</option>
+              <option value="WANT">I Want to Learn (Want)</option>
+            </select>
+            <button type="submit">Add Skill</button>
+          </form>
+
+          <div class="skills-display">
+            <div>
+              <h4>Offering:</h4>
+              <ul id="offer-list" class="tag-list offer"></ul>
+            </div>
+            <div>
+              <h4>Wanting:</h4>
+              <ul id="want-list" class="tag-list want"></ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 3: Compatibility Matches -->
+        <section class="card">
+          <h2>3. Skill Matches</h2>
+          <div id="matches-list"></div>
+        </section>
+      </div>
+
+      <div class="grid">
+        <!-- Section 4: Collaboration Requests -->
+        <section class="card">
+          <h2>4. Collaboration Requests</h2>
+          <div id="requests-list"></div>
+        </section>
+
+        <!-- Section 5: Active Collaborations & Chat -->
+        <section class="card">
+          <h2>5. Ongoing Collaborations</h2>
+          <div id="active-collabs"></div>
+          
+          <div id="chat-box" class="hidden">
+            <h4 id="chat-title">Session Chat</h4>
+            <div id="messages-container"></div>
+            <form id="message-form">
+              <input type="text" id="message-input" placeholder="Coordinate your session..." required />
+              <button type="submit">Send</button>
+            </form>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
