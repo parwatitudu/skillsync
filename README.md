@@ -33,6 +33,17 @@ SkillSync is a full-stack peer-to-peer skill exchange platform that connects stu
 
 ---
 
+## Screenshots
+
+### Compatibility Matching & Skill Profile
+![SkillSync Dashboard](screenshots/dashboard.png)
+![skillSync Compatibility match](screenshots/compatibility-match.png)
+
+### Ongoing Collaboration & Chat
+![Collaboration Chat](screenshots/collaboration-chat.png)
+
+---
+
 ## Project Structure
 
 ```text
